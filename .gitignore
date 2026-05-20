@@ -1,0 +1,10 @@
+# build artifacts
+output/
+*.stl
+*.f3d
+*.3mf
+
+# os / editor
+.DS_Store
+__pycache__/
+*.pyc
